@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form phản hồi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: auto;
+            text-align: center;
+        }
+
+        /* Tiêu đề form */
+        h2 {
+            background-color: #1e90ff;
+            color: white;
+            padding: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 2px solid #1e90ff;
+            font-size: 16px;
+        }
+
+        textarea {
+            height: 120px;
+        }
+
+        /* Nút gửi */
+        button {
+            margin-top: 20px;
+            padding: 8px 15px;
+            background-color: #00bfff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Ý Kiến Phản Hồi tới Nha Sỹ</h2>
+
+        <form>
+            <label>Họ và tên:</label>
+            <input type="text" placeholder="Nhập họ và tên">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Nhập email của bạn">
+
+            <label>Phản hồi của bạn:</label>
+            <textarea placeholder="Nhập ý kiến của bạn..."></textarea>
+
+            <button type="submit">Gửi ý kiến</button>
+        </form>
+    </div>
+
+</body>
+</html>
